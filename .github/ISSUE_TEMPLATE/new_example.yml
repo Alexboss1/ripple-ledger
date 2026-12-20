@@ -1,0 +1,8 @@
+name: New example
+description: Propose a fictional example or adapter
+labels: [example, "good first issue"]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: Example idea, description: Fictional people and places only. }
+    validations: { required: true }
