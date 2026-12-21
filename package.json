@@ -1,0 +1,57 @@
+{
+  "description": "Decisions that come back: schedule delayed consequences with because-attribution, memory tags and follow-up choices.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "keywords": [
+    "simulation",
+    "game-dev",
+    "consequences",
+    "ledger",
+    "decision",
+    "typescript"
+  ],
+  "license": "Apache-2.0",
+  "name": "ripple-ledger",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.check.json",
+    "example": "node examples/city-builder.ts",
+    "test": "node --test \"test/*.test.ts\"",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test",
+    "pretest": "npm run build",
+    "preexample": "npm run build"
+  },
+  "sideEffects": false,
+  "type": "module",
+  "version": "0.1.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "CHANGELOG.md"
+  ],
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "@types/node": "^24.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexboss1/ripple-ledger.git"
+  },
+  "homepage": "https://github.com/Alexboss1/ripple-ledger#readme",
+  "bugs": {
+    "url": "https://github.com/Alexboss1/ripple-ledger/issues"
+  },
+  "author": "Gideon Omoba"
+}
